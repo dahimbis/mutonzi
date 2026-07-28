@@ -4,7 +4,7 @@ Take a photo of a building or object and watch how it was likely built in a cart
 
 ## Overview
 
-BuiltStory is an educational web application that transforms any photograph of a building, bridge, piece of furniture, electronic device, or everyday object into an animated construction/manufacturing story. Users upload a photo, the app identifies the object, generates a step-by-step build process, creates cartoon illustrations for each stage, and presents them as an animated story with narration.
+BuiltStory is a web application that transforms any photograph of a building, bridge, piece of furniture, electronic device, or everyday object into an animated construction/manufacturing story. Users upload a photo, the app identifies the object, generates a step-by-step build process, creates cartoon illustrations for each stage, and presents them as an animated story with narration.
 
 ## Core Features
 
