@@ -1,4 +1,4 @@
-# BuiltStory - See How Anything Was Built
+# Mutonzi - See How Anything Was Built
 
 Take a photo of a building or object and watch how it was likely built in a cartoon step-by-step story.
 
