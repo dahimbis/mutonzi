@@ -26,9 +26,6 @@ Mutonzi is a web application that transforms any photograph of a building, bridg
 5. Watch the animated construction/manufacturing story
 6. Replay, share, or save the story
 
-## Screenshots
-
-*Landing page, upload flow, story player, and My Stories page screenshots go here.*
 
 ## Technical Architecture
 
