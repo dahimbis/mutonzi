@@ -127,7 +127,7 @@ When `NEXT_PUBLIC_USE_MOCK_AI=true` (default), the app uses pre-built data for 7
 
 Mock mode generates programmatic SVG illustrations showing progressive construction. No external API calls are made.
 
-## Real AI Mode
+## AI Mode
 
 Set in `.env.local`:
 
